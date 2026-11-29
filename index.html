@@ -270,6 +270,7 @@
   <p class="section-hint">Click any project to see the full write-up.</p>
 
   <div class="project-nav">
+    <a href="#project-tallygrain">🔬 Tallygrain</a>
     <a href="#project-uvc">🦠 UV-C Cleaner</a>
     <a href="#project-wind">🌬️ Wind Energy Harvester</a>
     <a href="#project-histogram">📊 Distribution Fitting Tool</a>
@@ -277,6 +278,62 @@
   </div>
 
   <div class="project-list">
+
+    <!-- ===================== TALLYGRAIN ===================== -->
+    <details class="project-card" id="project-tallygrain">
+      <summary class="project-summary">
+        <img class="project-thumb" src="images/tallygrain1.webp" alt="Tallygrain outlining gold nanoparticles in an SEM image" loading="lazy">
+        <div class="project-overview">
+          <div class="exp-head">
+            <h3>Tallygrain</h3>
+            <span class="exp-dates">In Progress</span>
+          </div>
+          <p class="project-tagline">AI-assisted particle sizing for SEM/TEM microscope images.</p>
+          <div class="stats">
+            <div class="stat"><span class="stat-num">Live</span><span class="stat-label">browser-based demo</span></div>
+            <div class="stat"><span class="stat-num">U-Net</span><span class="stat-label">model plus classical segmentation</span></div>
+            <div class="stat"><span class="stat-num">Auto</span><span class="stat-label">scale bar reading</span></div>
+          </div>
+          <ul class="overview-points">
+            <li>Detects nanoparticles in electron microscopy images and measures their size distribution</li>
+            <li>Background flattening and watershed splitting, combined with a U-Net model</li>
+            <li>Collecting labelled lab images to improve accuracy on small particles on textured supports</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>PyTorch (U-Net)</span><span>JavaScript</span><span>Image processing</span></div>
+          <span class="expand-hint">Show full details</span>
+        </div>
+      </summary>
+
+      <div class="project-grid">
+        <div class="project-text">
+          <div class="link-row">
+            <a href="https://jemichael2024.github.io/Tallygrain" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-arrow-up-right-from-square"></i> Open live demo</a>
+            <a href="https://github.com/jemichael2024/Tallygrain" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> View on GitHub</a>
+          </div>
+
+          <h4>Project Overview</h4>
+          <p>
+            A browser-based tool that detects nanoparticles in electron microscopy images and measures their
+            size distribution. It uses classical segmentation (background flattening, watershed splitting)
+            plus a U-Net model, and reads the scale bar automatically.
+          </p>
+
+          <h4>Current Status</h4>
+          <p>
+            It works well on clean TEM gold images. I&rsquo;m currently collecting labelled lab images to improve
+            accuracy on small particles on textured supports.
+          </p>
+
+          <h4>Tech Stack</h4>
+          <p>Python, PyTorch (U-Net), JavaScript, image processing</p>
+        </div>
+
+        <div class="project-media">
+          <img src="images/tallygrain1.webp" alt="Detected particles outlined on an SEM image of gold on carbon" loading="lazy">
+          <img src="images/tallygrain2.webp" alt="Tallygrain app showing detection, size statistics and diameter histogram" loading="lazy">
+        </div>
+      </div>
+    </details>
 
     <!-- ===================== UV-C ===================== -->
     <details class="project-card" id="project-uvc">
